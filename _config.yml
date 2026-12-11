@@ -65,10 +65,8 @@ author:
   zhihu:
 
 publication_category:
-  books:
-    title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'
+  arxiv:
+    title: 'arXiv'
   conferences:
     title: 'Conference Papers'
 
